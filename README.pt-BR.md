@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="lgpd-ropa-kit · Verde Terminal cover" width="100%" />
+</p>
+
 # lgpd-ropa-kit
 
 [![CI](https://github.com/gavicoding/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/lgpd-ropa-kit/actions/workflows/ci.yml)
