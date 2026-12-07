@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/gavicoding/lgpd-ropa-kit/schema/ropa.schema.json",
+  "$id": "https://github.com/gavicode/lgpd-ropa-kit/schema/ropa.schema.json",
   "title": "lgpd-ropa-kit inventory",
   "description": "Record of Processing Activities (LGPD art. 37). One organization file plus one file per processing operation.",
   "$defs": {

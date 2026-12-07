@@ -4,7 +4,7 @@
 
 # lgpd-ropa-kit
 
-[![CI](https://github.com/gavicoding/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/lgpd-ropa-kit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20to%203.13-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -36,7 +36,7 @@ review, history and diffs for free, and checks it every time it changes.
 Requires Python 3.10 or newer.
 
 ```bash
-pip install git+https://github.com/gavicoding/lgpd-ropa-kit.git
+pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
 ```
 
 ## Quick start
@@ -156,7 +156,7 @@ override that decision for a specific operation.
 Keep the inventory in its own repository and add a workflow:
 
 ```yaml
-- run: pip install git+https://github.com/gavicoding/lgpd-ropa-kit.git
+- run: pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
 - run: ropa-kit validate inventario
 - run: ropa-kit report inventario -o ropa.html
 ```

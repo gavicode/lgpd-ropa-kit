@@ -4,7 +4,7 @@
 
 # lgpd-ropa-kit
 
-[![CI](https://github.com/gavicoding/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/lgpd-ropa-kit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/lgpd-ropa-kit/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20a%203.13-blue)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
 
@@ -36,7 +36,7 @@ ganha revisão por pull request, histórico e comparação de versões, e é con
 Precisa do Python 3.10 ou mais novo.
 
 ```bash
-pip install git+https://github.com/gavicoding/lgpd-ropa-kit.git
+pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
 ```
 
 ## Uso rápido
@@ -156,7 +156,7 @@ operação trata dado sensível ou dado de criança ou adolescente. Use `risk.re
 Guarde o inventário num repositório próprio e adicione um workflow:
 
 ```yaml
-- run: pip install git+https://github.com/gavicoding/lgpd-ropa-kit.git
+- run: pip install git+https://github.com/gavicode/lgpd-ropa-kit.git
 - run: ropa-kit validate inventario
 - run: ropa-kit report inventario -o ropa.html
 ```
